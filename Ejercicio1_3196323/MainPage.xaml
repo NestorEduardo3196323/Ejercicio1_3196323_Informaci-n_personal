@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ejercicio1_3196323.MainPage"
+             Title="Informacion Personal">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="15">
+
+            <Label Text="Informacion Personal"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Nombre:" FontAttributes="Bold" FontSize="18" />
+            <Label Text="Nestor Eduardo Martinez" FontSize="18" />
+
+            <Label Text="Direccion:" FontAttributes="Bold" FontSize="18" />
+            <Label Text="Lourdes, El Salvador" FontSize="18" />
+
+            <Label Text="Telefono:" FontAttributes="Bold" FontSize="18" />
+            <Label Text="+503 7777-7777" FontSize="18" />
+
+            <Label Text="Correo electronico:" FontAttributes="Bold" FontSize="18" />
+            <Label Text="nestor.deo04@gmail.com" FontSize="18" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

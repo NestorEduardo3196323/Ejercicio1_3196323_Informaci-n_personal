@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nesto\\Desktop\\Ejercicio A a G\\Analisis de resultado\\Ejercicio1_3196323\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7EB073FF-1BF6-5FDE-755A-B1F1CEC2FA36}|Ejercicio1_3196323\\Ejercicio1_3196323.csproj|c:\\users\\nesto\\desktop\\ejercicio a a g\\analisis de resultado\\ejercicio1_3196323\\ejercicio1_3196323\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7EB073FF-1BF6-5FDE-755A-B1F1CEC2FA36}|Ejercicio1_3196323\\Ejercicio1_3196323.csproj|solutionrelative:ejercicio1_3196323\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\nesto\\Desktop\\Ejercicio A a G\\Analisis de resultado\\Ejercicio1_3196323\\Ejercicio1_3196323\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Ejercicio1_3196323\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\nesto\\Desktop\\Ejercicio A a G\\Analisis de resultado\\Ejercicio1_3196323\\Ejercicio1_3196323\\MainPage.xaml",
+              "RelativeToolTip": "Ejercicio1_3196323\\MainPage.xaml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T13:42:10.679Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
